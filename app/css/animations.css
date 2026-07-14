@@ -1,0 +1,691 @@
+/* ==========================================================
+   Assemblage Infrastructure Showcase
+   animations.css
+========================================================== */
+
+
+/* ===============================
+        KEYFRAMES
+================================ */
+
+@keyframes float {
+
+    0%{
+        transform:translateY(0px);
+    }
+
+    50%{
+        transform:translateY(-20px);
+    }
+
+    100%{
+        transform:translateY(0px);
+    }
+
+}
+
+
+@keyframes floatReverse{
+
+    0%{
+        transform:translateY(0px);
+    }
+
+    50%{
+        transform:translateY(18px);
+    }
+
+    100%{
+        transform:translateY(0px);
+    }
+
+}
+
+
+@keyframes pulse{
+
+    0%{
+        transform:scale(1);
+        opacity:.6;
+    }
+
+    50%{
+        transform:scale(1.08);
+        opacity:1;
+    }
+
+    100%{
+        transform:scale(1);
+        opacity:.6;
+    }
+
+}
+
+
+@keyframes rotateGlow{
+
+    from{
+        transform:rotate(0deg);
+    }
+
+    to{
+        transform:rotate(360deg);
+    }
+
+}
+
+
+@keyframes glow{
+
+    0%{
+        box-shadow:0 0 15px rgba(0,212,255,.15);
+    }
+
+    50%{
+        box-shadow:0 0 40px rgba(0,212,255,.45);
+    }
+
+    100%{
+        box-shadow:0 0 15px rgba(0,212,255,.15);
+    }
+
+}
+
+
+@keyframes heroFade{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(50px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+
+@keyframes slideLeft{
+
+    from{
+
+        opacity:0;
+
+        transform:translateX(-60px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateX(0);
+
+    }
+
+}
+
+
+@keyframes slideRight{
+
+    from{
+
+        opacity:0;
+
+        transform:translateX(60px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateX(0);
+
+    }
+
+}
+
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+
+@keyframes shine{
+
+    from{
+
+        left:-100%;
+
+    }
+
+    to{
+
+        left:120%;
+
+    }
+
+}
+
+
+
+@keyframes gradientMove{
+
+    0%{
+
+        background-position:0% 50%;
+
+    }
+
+    50%{
+
+        background-position:100% 50%;
+
+    }
+
+    100%{
+
+        background-position:0% 50%;
+
+    }
+
+}
+
+
+
+/* ===============================
+      HERO ANIMATION
+================================ */
+
+.hero-content{
+
+    animation:heroFade 1s ease;
+
+}
+
+.tagline{
+
+    animation:slideLeft 1s ease;
+
+}
+
+.hero h1{
+
+    animation:fadeUp 1.2s ease;
+
+}
+
+.hero-description{
+
+    animation:fadeUp 1.4s ease;
+
+}
+
+.hero-buttons{
+
+    animation:fadeUp 1.6s ease;
+
+}
+
+
+
+/* ===============================
+     FLOATING BACKGROUND
+================================ */
+
+.c1{
+
+    animation:
+
+    float 8s ease-in-out infinite,
+
+    pulse 5s infinite;
+
+}
+
+.c2{
+
+    animation:
+
+    floatReverse 10s ease-in-out infinite,
+
+    pulse 6s infinite;
+
+}
+
+.c3{
+
+    animation:
+
+    float 9s ease infinite,
+
+    pulse 7s infinite;
+
+}
+
+
+
+/* ===============================
+       HERO CARDS
+================================ */
+
+.grid-card{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.grid-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:120px;
+
+    height:250%;
+
+    background:rgba(255,255,255,.08);
+
+    transform:rotate(25deg);
+
+    left:-150px;
+
+    top:-60px;
+
+}
+
+.grid-card:hover::before{
+
+    animation:shine .9s linear;
+
+}
+
+.grid-card:hover{
+
+    animation:glow 1.5s infinite;
+
+}
+
+
+
+/* ===============================
+      BUTTON EFFECTS
+================================ */
+
+.btn-primary{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.btn-primary::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:60px;
+
+    height:220%;
+
+    background:rgba(255,255,255,.25);
+
+    transform:rotate(25deg);
+
+    left:-90px;
+
+    top:-60px;
+
+}
+
+.btn-primary:hover::before{
+
+    animation:shine .8s linear;
+
+}
+
+.btn-primary:hover{
+
+    animation:glow 1.4s infinite;
+
+}
+
+
+
+/* ===============================
+      SECTION TITLES
+================================ */
+
+.section-title{
+
+    animation:fadeUp 1s ease;
+
+}
+
+
+
+/* ===============================
+        ABOUT
+================================ */
+
+.about-card{
+
+    animation:fadeUp .8s ease;
+
+}
+
+.about-card:hover{
+
+    transform:
+
+    translateY(-10px)
+
+    scale(1.02);
+
+}
+
+
+
+/* ===============================
+        PROJECT
+================================ */
+
+.project-card{
+
+    animation:fadeUp .8s ease;
+
+}
+
+.project-card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+
+
+/* ===============================
+       SERVICES
+================================ */
+
+.service-card{
+
+    animation:fadeUp .8s ease;
+
+}
+
+.service-card:hover{
+
+    transform:
+
+    translateY(-15px)
+
+    scale(1.03);
+
+}
+
+
+
+/* ===============================
+      TECHNOLOGY
+================================ */
+
+.tech-grid span{
+
+    transition:.35s;
+
+}
+
+.tech-grid span:hover{
+
+    transform:
+
+    translateY(-8px)
+
+    scale(1.05);
+
+}
+
+
+
+/* ===============================
+        STATS
+================================ */
+
+.stat-card{
+
+    transition:.4s;
+
+}
+
+.stat-card:hover{
+
+    transform:translateY(-12px);
+
+    animation:glow 1.6s infinite;
+
+}
+
+
+
+/* ===============================
+         CTA
+================================ */
+
+.cta .btn-primary{
+
+    animation:glow 3s infinite;
+
+}
+
+
+
+/* ===============================
+      FOOTER LINKS
+================================ */
+
+.footer-links a{
+
+    position:relative;
+
+}
+
+.footer-links a::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:0;
+
+    height:2px;
+
+    background:#00d4ff;
+
+    left:0;
+
+    bottom:-5px;
+
+    transition:.3s;
+
+}
+
+.footer-links a:hover::after{
+
+    width:100%;
+
+}
+
+
+
+/* ===============================
+     GRADIENT BACKGROUND
+================================ */
+
+.hero{
+
+    background:
+
+    linear-gradient(
+
+        -45deg,
+
+        #050816,
+
+        #081021,
+
+        #0f172a,
+
+        #050816
+
+    );
+
+    background-size:400% 400%;
+
+    animation:gradientMove 16s ease infinite;
+
+}
+
+
+
+/* ===============================
+     SMOOTH REVEAL
+================================ */
+
+.reveal{
+
+    opacity:0;
+
+    transform:translateY(60px);
+
+    transition:1s;
+
+}
+
+.reveal.active{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+
+
+
+/* ===============================
+      IMAGE PLACEHOLDER
+================================ */
+
+.placeholder{
+
+    background:
+
+    linear-gradient(
+
+        135deg,
+
+        #111827,
+
+        #1e293b
+
+    );
+
+    border-radius:18px;
+
+    animation:gradientMove 6s infinite;
+
+}
+
+
+
+/* ===============================
+        HOVER ICON
+================================ */
+
+.service-card h3::before{
+
+    content:"◉";
+
+    color:#00d4ff;
+
+    margin-right:10px;
+
+}
+
+
+
+/* ===============================
+      SCROLL INDICATOR
+================================ */
+
+.scroll-down{
+
+    animation:float 2s infinite;
+
+}
+
+
+
+/* ===============================
+      NAVBAR EFFECT
+================================ */
+
+header{
+
+    transition:.4s;
+
+}
+
+header:hover{
+
+    backdrop-filter:blur(30px);
+
+}
+
+
+
+/* ===============================
+      FUTURE SUPPORT
+================================ */
+
+.hidden{
+
+    opacity:0;
+
+}
+
+.visible{
+
+    opacity:1;
+
+}
